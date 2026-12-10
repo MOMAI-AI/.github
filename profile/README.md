@@ -32,7 +32,7 @@
 <table>
 <tr><th>Layer</th><th>Repository</th><th>Role</th><th>Last sync</th></tr>
 <tr><td>Runtime</td><td><a href="https://github.com/MOMAI-AI/hermes-core">hermes-core</a></td><td>Agent Runtime, Orchestration, Model Gateway</td><td>2026-12-11</td></tr>
-<tr><td>Identity</td><td><a href="https://github.com/MOMAI-AI/momai-profile-system">momai-profile-system</a></td><td>AI Identity, Profile Lifecycle</td><td>2026-08-24</td></tr>
+<tr><td>Identity</td><td><a href="https://github.com/MOMAI-AI/momai-profile-system">momai-profile-system</a></td><td>AI Identity, Profile Lifecycle</td><td>2026-12-11</td></tr>
 <tr><td>Personality</td><td><a href="https://github.com/MOMAI-AI/momai-soul-library">momai-soul-library</a></td><td>AI Personality Assets</td><td>2026-12-11</td></tr>
 <tr><td>Capabilities</td><td><a href="https://github.com/MOMAI-AI/momai-skill-engine">momai-skill-engine</a></td><td>AI Capability Modules (45+)</td><td>2026-12-11</td></tr>
 <tr><td>Knowledge</td><td><a href="https://github.com/MOMAI-AI/momai-knowledge-engine">momai-knowledge-engine</a></td><td>Knowledge Base Infrastructure</td><td>2026-08-24</td></tr>
